@@ -5,10 +5,10 @@
 firefoxやsafariにも対応予定。（重要なところの挙動が違うため対応に時間がかかっちゃってます）
 
 ## URLはどこ？
-今のとここの辺り
+今のとここの辺り.
+
 1. [LitroKeyboard_1](http://bitchunk.kemono.jp/app/litrosound/)
-2. [Litrokeyboard_2](http://ham78.orz.hm/~ebodai/ltsnd)
-へアクセス
+2. [LitroKeyboard_2](http://ham78.orz.hm/~ebodai/ltsnd)
 
 ## 操作は？マウス使わないの？
 * 決定：**．（ドット）キー**
