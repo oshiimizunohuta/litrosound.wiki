@@ -7,7 +7,6 @@ firefoxやsafariにも対応予定。（重要なところの挙動が違うた�
 ## URLはどこ？
 今のとここの辺り
 1. [LitroKeyboard_1](http://bitchunk.kemono.jp/app/litrosound/)
-か
 2. [Litrokeyboard_2](http://ham78.orz.hm/~ebodai/ltsnd)
 へアクセス
 
