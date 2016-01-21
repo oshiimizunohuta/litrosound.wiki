@@ -1,3 +1,6 @@
+### キーボードのwikiはこちら
+https://github.com/oshiimizunohuta/litrokeyboard/wiki/
+
 # 起動してみよう
 ## うちのブラウザは対応していますか？
 現在chromeとoperaで安定動作を確認しています。webkit(chromium)系？
